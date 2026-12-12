@@ -15,10 +15,11 @@ Course: Massive Data Mining
   - `fig1_heatmap.png` (Figure 1: Spearman correlation matrix)
   - `fig2_trend.png` (Figure 2: overall score over time)
   - `table1_regression.csv` (Table 1: OLS coefficients)
-  - `descriptives.csv`, `correlations_with_overall.csv`,
-    `good_vs_bad_days.csv`
+  - `descriptives.csv`, `correlations_with_overall.csv`, `good_vs_bad_days.csv`
+  - `regression_summary.txt`
+
 
 ## How to reproduce
 ```bash
-pip install -r requirements.txt
-python main.py
+py -m pip install -r requirements.txt
+py main.py

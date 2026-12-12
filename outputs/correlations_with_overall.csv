@@ -1,0 +1,11 @@
+feature,pearson_r,pearson_p,spearman_r,spearman_p
+Sport,0.562,0.0,0.598,0.0
+Productivity,0.409,0.001,0.442,0.0
+Social Life,0.4,0.001,0.381,0.002
+Family,0.252,0.048,0.207,0.107
+Study,0.206,0.108,0.195,0.13
+Recreational Time,0.14,0.277,0.159,0.217
+Personal Time,0.116,0.369,0.14,0.279
+Gaming,-0.015,0.908,0.023,0.858
+Health,-0.069,0.596,-0.179,0.163
+Stress,-0.3,0.018,-0.242,0.058
